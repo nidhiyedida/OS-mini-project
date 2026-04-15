@@ -1,0 +1,1 @@
+savedcmd_/home/nidhi/OS-Jackfruit/boilerplate/monitor.ko := ld -r -EL  -maarch64elf -z noexecstack --no-warn-rwx-segments --build-id=sha1  -T scripts/module.lds -o /home/nidhi/OS-Jackfruit/boilerplate/monitor.ko /home/nidhi/OS-Jackfruit/boilerplate/monitor.o /home/nidhi/OS-Jackfruit/boilerplate/monitor.mod.o

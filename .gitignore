@@ -1,0 +1,14 @@
+rootfs-*
+*.tar.gz
+
+*.o
+*.ko
+*.mod
+*.mod.c
+*.order
+Module.symvers
+
+engine
+cpu_hog
+memory_hog
+io_pulse

@@ -1,0 +1,1 @@
+savedcmd_/home/nidhi/OS-Jackfruit/boilerplate/Module.symvers :=  scripts/mod/modpost -M -m -a      -o /home/nidhi/OS-Jackfruit/boilerplate/Module.symvers -T /home/nidhi/OS-Jackfruit/boilerplate/modules.order -i Module.symvers -e 
